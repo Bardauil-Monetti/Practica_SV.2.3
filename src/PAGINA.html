@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Selector de Color RGB</title>
+    <style>
+        .titulo{
+            text-align: center;
+        }
+        body{
+            background-color: black;
+            color: white;
+        }
+        .btn_color{
+            display: flex;
+            justify-content: center;
+        }
+        .btn_color button{
+            border-radius: 50%;
+            width: 80px;
+            height: 80px;
+            border: 3px solid white;
+        }
+        .rojo  { background-color: red; }
+        .verde { background-color: green; }
+        .azul  { background-color: blue; }
+        .blanco { background-color: white; }
+        .gris  { background-color: #34495e; }
+        
+    </style>
+</head>
+    <body>
+        <h1 class = "titulo">Selector de Color RGB</h1>
+        <span>Color Actual: XXX</span>
+        <div class = "btn_color">
+            <a href='/rojo'><button class="rojo" type="button"></button></a>
+            <a href='/verde'></a><button class="verde" type="button"></button></a>
+            <a href='/azul'></a><button class="azul" type="button"></button></a>
+            <a href='/blanco'></a><button class="blanco" type="button"></button></a>
+            <a href='/gris'></a><button class="gris" type="button"></button></a>
+        </div>
+    </body>
+</html>
